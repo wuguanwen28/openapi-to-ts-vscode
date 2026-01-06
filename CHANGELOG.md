@@ -1,9 +1,8 @@
-# Change Log
+# 更新日志
 
-All notable changes to the "openapi-to-ts-vscode" extension will be documented in this file.
-
-Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how to structure this file.
-
-## [Unreleased]
-
-- Initial release
+## [0.1.4] - 2026-01-06
+ - 新增分割类型文件属性
+ - 新增类型声明类型，支持interface和type
+ - 新增小驼峰命名文件和请求函数属性
+ - 新增index文件的导出类型属性
+  

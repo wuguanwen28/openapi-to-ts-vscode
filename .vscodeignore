@@ -2,6 +2,9 @@
 .vscode-test/**
 out/**
 node_modules/**
+!node_modules/prettier/
+!node_modules/prettier/**
+!node_modules/wgw-openapi-to-ts/templates/**
 src/**
 .gitignore
 .yarnrc
@@ -12,3 +15,6 @@ vsc-extension-quickstart.md
 **/*.map
 **/*.ts
 **/.vscode-test.*
+webview/**
+!webview/dist/**
+prettier.config.js

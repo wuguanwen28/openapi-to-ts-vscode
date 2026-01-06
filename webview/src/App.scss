@@ -1,0 +1,171 @@
+.App {
+  width: 100%;
+  height: 100%;
+  padding-top: 20px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  transition: color 0.3s;
+  --primary-color: #1890ff;
+
+  &.vscode-dark {
+    --primary-color: #4fc1ff;
+    background-color: #1e1e1e;
+    .select-all {
+      color: #fff;
+    }
+
+    .ant-checkbox .ant-checkbox-inner {
+      border-color: #ddd;
+    }
+
+    .ant-checkbox-checked .ant-checkbox-inner {
+      border-color: var(--primary-color);
+    }
+
+    .ant-checkbox-indeterminate .ant-checkbox-inner {
+      border-color: #ddd !important;
+    }
+
+    .route-item .desc,
+    .ant-select-arrow,
+    .ant-select-selection-placeholder {
+      color: #aaa;
+    }
+  }
+
+  &.vscode-light {
+    color: fff;
+  }
+}
+
+.form-box {
+  width: 100%;
+  max-width: 80%;
+  margin: 0 auto;
+  padding-right: 13px;
+
+  .title {
+    color: var(--primary-color);
+    font-size: 18px;
+    font-weight: bold;
+  }
+
+  .ant-form-item .ant-form-item-label > label {
+    color: var(--primary-color) !important;
+  }
+
+  .select-all {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding-right: 32px;
+    font-size: 13px;
+    color: #666;
+  }
+
+  .radio-item {
+    text-align: left;
+  }
+}
+
+.routes-box {
+  flex: 1;
+  overflow-y: scroll;
+  padding: 12px 0;
+
+  > div {
+    width: 100%;
+    max-width: 80%;
+    min-height: 300px;
+    position: relative;
+    margin: 0 auto;
+  }
+
+  .empty-box {
+    width: 100%;
+    height: 100%;
+    min-height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .ant-collapse-header {
+    align-items: center !important;
+  }
+
+  .ant-spin {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .tag-name {
+    font-size: 20px;
+    font-weight: bold;
+
+    > .desc {
+      font-size: 13px;
+      margin-left: 12px;
+      font-weight: normal;
+    }
+  }
+
+  .route-item {
+    --color: var(--primary-color);
+    --bg-color: #1b9fff22;
+
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+    border: 1px solid var(--color);
+    background-color: var(--bg-color);
+    border-radius: 4px;
+    padding: 4px;
+    padding-right: 12px;
+
+    &-method {
+      width: 80px;
+      height: 30px;
+      background-color: var(--color);
+      border-radius: 4px;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      font-weight: bold;
+      user-select: none;
+    }
+
+    &-name {
+      flex: 1;
+      font-size: 14px;
+      padding: 0 10px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+
+      .desc {
+        color: #777;
+        font-size: 12px;
+        margin-left: 12px;
+      }
+    }
+  }
+}
